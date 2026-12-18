@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>1–30 Multiplication Tables | Interactive Math Explorer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-theme="tables" data-page="tables">
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-logo">×</span>
+        <span class="brand-text">
+          <span class="brand-title">Math Studio</span>
+          <span class="brand-sub">Python + HTML + CSS + JS</span>
+        </span>
+      </a>
+      <nav class="stepper" aria-label="Math Pages">
+        <a class="step-pill" href="index.html">1. Cube Roots (1–50)</a>
+        <a class="step-pill" href="squares.html">2. Squares (1–50)</a>
+        <a class="step-pill" href="square-roots.html">3. Square Roots (1–20)</a>
+        <a class="step-pill active" href="tables.html">4. Tables (1–30)</a>
+        <a class="step-pill" href="fractions.html">5. Fractions (1/1–1/50)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-top">
+        <div>
+          <div class="page-badge">Page 4 of 5 • Multiplication Tables</div>
+          <h1>Multiplication Tables 1 to 30</h1>
+          <p>
+            Colorful designer cards for all tables from <strong>Table of 1</strong> to <strong>Table of 30</strong>.
+            Jump between ranges (1–10, 11–20, 21–30), search any multiple, or practice with Quiz Mode!
+          </p>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-chip">
+            <span class="stat-num">1–30</span>
+            <span class="stat-label">Tables</span>
+          </div>
+          <div class="stat-chip">
+            <span class="stat-num">300</span>
+            <span class="stat-label">Facts</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="toolbar" aria-label="Filter and search controls">
+      <div class="search-wrap">
+        <span class="search-icon">🔍</span>
+        <input id="searchInput" type="search" placeholder="Search table (e.g. 19) or answer (171)..." autocomplete="off" />
+      </div>
+      <div class="toolbar-actions">
+        <button class="chip-btn active" data-filter="all" type="button">All (1–30)</button>
+        <button class="chip-btn" data-filter="1-10" type="button">1–10</button>
+        <button class="chip-btn" data-filter="11-20" type="button">11–20</button>
+        <button class="chip-btn" data-filter="21-30" type="button">21–30</button>
+        <button class="quiz-toggle" id="quizToggle" type="button">Quiz Mode: Hide Answers</button>
+      </div>
+    </section>
+
+    <section id="mathGrid" class="tables-grid" aria-live="polite"></section>
+    <div id="emptyState" class="empty-state">No matching multiplication tables found. Try another number!</div>
+    <p class="footer-note">Tip: Click any table card to copy the full table or reveal answers in Quiz Mode.</p>
+  </main>
+
+  <a class="corner-nav-prev" href="square-roots.html" aria-label="Previous page: Square Roots 1 to 20">
+    <span>← Square Roots</span>
+  </a>
+
+  <a class="corner-nav-next" href="fractions.html" aria-label="Next page: Fractions 1/1 to 1/50">
+    <span>Next: Fractions (1/1–1/50)</span>
+    <span class="arrow">→</span>
+  </a>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

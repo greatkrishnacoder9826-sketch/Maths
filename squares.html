@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>1–50 Squares | Interactive Math Explorer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-theme="squares" data-page="squares">
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-logo">x²</span>
+        <span class="brand-text">
+          <span class="brand-title">Math Studio</span>
+          <span class="brand-sub">Python + HTML + CSS + JS</span>
+        </span>
+      </a>
+      <nav class="stepper" aria-label="Math Pages">
+        <a class="step-pill" href="index.html">1. Cube Roots (1–50)</a>
+        <a class="step-pill active" href="squares.html">2. Squares (1–50)</a>
+        <a class="step-pill" href="square-roots.html">3. Square Roots (1–20)</a>
+        <a class="step-pill" href="tables.html">4. Tables (1–30)</a>
+        <a class="step-pill" href="fractions.html">5. Fractions (1/1–1/50)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-top">
+        <div>
+          <div class="page-badge">Page 2 of 5 • Squares</div>
+          <h1>Squares from 1 to 50</h1>
+          <p>
+            Master every square from <strong>1² = 1</strong> up to <strong>50² = 2500</strong>.
+            Filter by Even or Odd squares, search any number, or switch on Quiz Mode to practice!
+          </p>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-chip">
+            <span class="stat-num">1–50</span>
+            <span class="stat-label">Range</span>
+          </div>
+          <div class="stat-chip">
+            <span class="stat-num">2500</span>
+            <span class="stat-label">Max Value</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="toolbar" aria-label="Filter and search controls">
+      <div class="search-wrap">
+        <span class="search-icon">🔍</span>
+        <input id="searchInput" type="search" placeholder="Search number (e.g. 25) or square (625)..." autocomplete="off" />
+      </div>
+      <div class="toolbar-actions">
+        <button class="chip-btn active" data-filter="all" type="button">All (50)</button>
+        <button class="chip-btn" data-filter="even" type="button">Even Squares</button>
+        <button class="chip-btn" data-filter="odd" type="button">Odd Squares</button>
+        <button class="quiz-toggle" id="quizToggle" type="button">Quiz Mode: Hide Answers</button>
+      </div>
+    </section>
+
+    <section id="mathGrid" class="math-grid" aria-live="polite"></section>
+    <div id="emptyState" class="empty-state">No matching squares found. Try another number!</div>
+    <p class="footer-note">Tip: Click any card to copy the square equation directly.</p>
+  </main>
+
+  <a class="corner-nav-prev" href="index.html" aria-label="Previous page: Cube Roots 1 to 50">
+    <span>← Cube Roots</span>
+  </a>
+
+  <a class="corner-nav-next" href="square-roots.html" aria-label="Next page: Square Roots 1 to 20">
+    <span>Next: Square Roots (1–20)</span>
+    <span class="arrow">→</span>
+  </a>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
