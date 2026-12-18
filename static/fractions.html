@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>1/1–1/50 Fractions | Interactive Math Explorer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-theme="fractions" data-page="fractions">
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-logo">1/n</span>
+        <span class="brand-text">
+          <span class="brand-title">Math Studio</span>
+          <span class="brand-sub">Python + HTML + CSS + JS</span>
+        </span>
+      </a>
+      <nav class="stepper" aria-label="Math Pages">
+        <a class="step-pill" href="index.html">1. Cube Roots (1–50)</a>
+        <a class="step-pill" href="squares.html">2. Squares (1–50)</a>
+        <a class="step-pill" href="square-roots.html">3. Square Roots (1–20)</a>
+        <a class="step-pill" href="tables.html">4. Tables (1–30)</a>
+        <a class="step-pill active" href="fractions.html">5. Fractions (1/1–1/50)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-top">
+        <div>
+          <div class="page-badge">Page 5 of 5 • Unit Fractions</div>
+          <h1>Fractions from 1/1 to 1/50</h1>
+          <p>
+            Every fraction from <strong>1/1</strong> to <strong>1/50</strong> with exact decimal and percentage answers,
+            computed with Python's high-precision <code>Decimal</code> module. Toggle Decimal or Percentage focus anytime!
+          </p>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-chip">
+            <span class="stat-num">1/1–1/50</span>
+            <span class="stat-label">Fractions</span>
+          </div>
+          <div class="stat-chip">
+            <span class="stat-num">12</span>
+            <span class="stat-label">Terminating</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="toolbar" aria-label="Filter and search controls">
+      <div class="search-wrap">
+        <span class="search-icon">🔍</span>
+        <input id="searchInput" type="search" placeholder="Search fraction (e.g. 1/7) or % (14.29%)..." autocomplete="off" />
+      </div>
+      <div class="toolbar-actions">
+        <button class="chip-btn active" data-filter="all" type="button">All (50)</button>
+        <button class="chip-btn" data-filter="exact" type="button">Terminating</button>
+        <button class="chip-btn" data-filter="repeating" type="button">Repeating</button>
+        <button class="chip-btn active" data-view="both" type="button">Decimal + %</button>
+        <button class="chip-btn" data-view="percent" type="button">% Focus</button>
+        <button class="quiz-toggle" id="quizToggle" type="button">Quiz Mode: Hide Answers</button>
+      </div>
+    </section>
+
+    <section id="mathGrid" class="math-grid" aria-live="polite"></section>
+    <div id="emptyState" class="empty-state">No matching fractions found. Try searching 1/8 or 12.5%!</div>
+    <p class="footer-note">Tip: You've reached Page 5! Use the corner button to return to Page 1 anytime.</p>
+  </main>
+
+  <a class="corner-nav-prev" href="tables.html" aria-label="Previous page: Tables 1 to 30">
+    <span>← Tables (1–30)</span>
+  </a>
+
+  <a class="corner-nav-next" href="index.html" aria-label="Restart from Page 1: Cube Roots 1 to 50">
+    <span>Restart: Cube Roots</span>
+    <span class="arrow">↺</span>
+  </a>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

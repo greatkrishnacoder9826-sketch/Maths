@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>1–20 Square Roots | Interactive Math Explorer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-theme="sqrt" data-page="square_roots">
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-logo">√x</span>
+        <span class="brand-text">
+          <span class="brand-title">Math Studio</span>
+          <span class="brand-sub">Python + HTML + CSS + JS</span>
+        </span>
+      </a>
+      <nav class="stepper" aria-label="Math Pages">
+        <a class="step-pill" href="index.html">1. Cube Roots (1–50)</a>
+        <a class="step-pill" href="squares.html">2. Squares (1–50)</a>
+        <a class="step-pill active" href="square-roots.html">3. Square Roots (1–20)</a>
+        <a class="step-pill" href="tables.html">4. Tables (1–30)</a>
+        <a class="step-pill" href="fractions.html">5. Fractions (1/1–1/50)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-top">
+        <div>
+          <div class="page-badge">Page 3 of 5 • Square Roots</div>
+          <h1>Square Roots from 1 to 20</h1>
+          <p>
+            Clean answers for <strong>√1</strong> through <strong>√20</strong>, featuring both decimal values and
+            simplified radical forms (like <strong>2√2</strong> and <strong>2√5</strong>) computed by Python.
+          </p>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-chip">
+            <span class="stat-num">1–20</span>
+            <span class="stat-label">Range</span>
+          </div>
+          <div class="stat-chip">
+            <span class="stat-num">4</span>
+            <span class="stat-label">Perfect Squares</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="toolbar" aria-label="Filter and search controls">
+      <div class="search-wrap">
+        <span class="search-icon">🔍</span>
+        <input id="searchInput" type="search" placeholder="Search number (e.g. 12) or radical (2√3)..." autocomplete="off" />
+      </div>
+      <div class="toolbar-actions">
+        <button class="chip-btn active" data-filter="all" type="button">All (20)</button>
+        <button class="chip-btn" data-filter="exact" type="button">Perfect Squares</button>
+        <button class="chip-btn" data-filter="surd" type="button">Radicals / Surds</button>
+        <button class="quiz-toggle" id="quizToggle" type="button">Quiz Mode: Hide Answers</button>
+      </div>
+    </section>
+
+    <section id="mathGrid" class="math-grid" aria-live="polite"></section>
+    <div id="emptyState" class="empty-state">No matching square roots found. Try another query!</div>
+    <p class="footer-note">Tip: Hover cards to inspect simplified radical forms or tap to copy.</p>
+  </main>
+
+  <a class="corner-nav-prev" href="squares.html" aria-label="Previous page: Squares 1 to 50">
+    <span>← Squares</span>
+  </a>
+
+  <a class="corner-nav-next" href="tables.html" aria-label="Next page: Tables 1 to 30">
+    <span>Next: Tables (1–30)</span>
+    <span class="arrow">→</span>
+  </a>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
